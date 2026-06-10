@@ -1,0 +1,1 @@
+{"root":["./src/App.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/lib/beatDetection.ts","./src/lib/exporter.ts","./src/lib/groq.ts","./src/lib/styleConfig.ts","./src/remotion/EditComposition.tsx"],"version":"5.9.3"}

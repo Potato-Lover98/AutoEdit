@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  background: #0a0a0a;
+}
+
+@layer components {
+  .slot-btn {
+    @apply inline-block w-full text-center px-2 py-1.5 rounded bg-zinc-800 hover:bg-zinc-700 cursor-pointer text-xs;
+  }
+}
